@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "ms-teams-apps": {
+      "source": "alinaqi/claude-bootstrap",
+      "sourceType": "github",
+      "skillPath": "skills/ms-teams-apps/SKILL.md",
+      "computedHash": "443823521db951e537635cbcf624f37efd22789c329ec49bbaa8994f34a9a26d"
+    }
+  }
+}
